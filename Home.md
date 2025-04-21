@@ -1,4 +1,4 @@
-## **Bienvenid@s a Planet Superheroes## **
+## **Bienvenid@s a Planet Superheroes** ##
 
 Equipo:
 * Marco Virinni Scrum Master
