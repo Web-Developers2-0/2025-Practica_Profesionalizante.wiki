@@ -1,8 +1,8 @@
-Welcome to the 2025-Practica_Profesionalizante wiki!
+## **Bienvenid@s a Planet Superheroes## **
 
 Equipo:
-1. Marco Virinni Scrum Master
-2. Emilce Robles Developer
-3. Paula Velez Developer
-4. Noah Nicanor Cassutti Developer
-5. Erick López Developer
+* Marco Virinni Scrum Master
+* Emilce Robles Developer
+* Paula Velez Developer
+* Noah Nicanor Cassutti Developer
+* Erick López Developer
