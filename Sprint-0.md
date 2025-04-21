@@ -10,6 +10,7 @@ Registro de Ceremonias
 - [ ] Se decidió priorizar funcionalidades core antes que mejoras UI.
 - [ ] Se solicitó revisión del endpoint de autenticación.
 
+
 # ✅ Sprint Review - Sprint [Nº 0]
 
 **🗓 Fecha:** [dd/mm/aaaa]  
@@ -25,6 +26,7 @@ Registro de Ceremonias
 
 - Agregar mensajes de error en formularios.
 - Testear el flujo completo de registro.
+
 
 # 🔄 Sprint Retrospective - Sprint [Nº 0]
 
@@ -46,3 +48,10 @@ Registro de Ceremonias
 | Acción | Responsable | Deadline |
 |--------|-------------|----------|
 |  | | 25/05 |
+
+
+# 🗓 DAILYS - Sprint [Nº 0]
+
+| 👥 Integrantes presentes: | Minuta | Fecha |
+|--------|-------------|----------|
+| Nombre Apellido,Nombre Apellido, Nombre Apellido  | Resumen |  25/05 |
