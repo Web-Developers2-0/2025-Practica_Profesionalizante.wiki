@@ -7,7 +7,7 @@ En el equipo del cuatrimestre pasado, compañeros abandonaron, por lo que buscam
 ---
 
 ### 1) **Reunión - Planning (10/04/2025)**
-
+Reencuentro con equipo y bienvenida y onboarding a nuevo integrante Erick.  Acceso a la organizacion. Se refresco sobre el estado de los proyectos en base a feedbacks de los docentes , lineamientos. 
 Durante esta reunión, se discutió la transición del proyecto completo. Se abordaron la necesidad de rediseñar componentes y funcionalidades, y la organización del equipo para el sprint 0.
 
 **Aspectos Generales:**
@@ -23,12 +23,17 @@ Asistencia: Emilce Robles, Ana Paula Velez, Noah Nicanor Peralta Cassutti, Marco
 ---
 
 
-### 2) **Reunión - Daily (11/04/2025)**
-
+### 2) **Reunión - Daily (16/04/2025)**
+Creacion del Repo , proyecto kanban y wiki. Lectura grupal de requerimientos solicitados. Se establecieron horarios fijos a las ceremonias.
 En esta reunión, se revisaron las condiciones técnicas para el correcto desarrollo de las aplicaciones web y mobile También se discutió la necesidad de despejar dudas acerca del diseño para, a partir de ello, especificar los requerimientos del sistema (IEE 830 e Historias de Usuario).
+
+Asistencia: Emilce Robles, Ana Paula Velez, Noah Nicanor Peralta Cassutti, Marco Virinni, Valentin Lorenti, Erick Lopez
+
 ---
 
-### 3) **Reunión - Daily (17/04/2025)**
+### 3) **Reunión - Daily (21/04/2025)**
+Bienvenida Valentino, onboarding. Acceso a la organizacion. Levantamos todos los integrantes todos los proyectos con finalidad de puesta en marcha y reporte de bugs.
+Se arman US solicitadas para el Sprint 0. Se define esquema de wiki y se definen roles del equipo.
 
 Revisamos las historias de usuario y tratamos de que todos deployemos los 2 proyectos, ya que había compañeros que no habían estado en los mismos.
 
@@ -37,6 +42,8 @@ Asistencia: Emilce Robles, Ana Paula Velez, Noah Nicanor Peralta Cassutti, Marco
 ---
 
 ### 4) **Reunión - Daily (19/04/2025)**
+Se define arquitectura de carpetas en el repositorio subiendo asi los proyectos y documentaciones al repositorio. Se crean y establece sistema de branches fundamentales por el momento.
+Se crea el produckt backlog a trabajar.
 
 En esta reunion revisamos cosas finales de este sprint, ordenamos las historias de usuario y vimos que requerimientos (funcionalidades) podríamos aportar nuevas a los proyectos.
 
