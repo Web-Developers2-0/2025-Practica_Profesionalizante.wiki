@@ -13,8 +13,9 @@
 
 # 📝 1) Sprint Planning - Sprint [Nº 0] (10/04/2025)
 
+
+Reencuentro con equipo y bienvenida y onboarding a nuevo integrante Erick. Acceso a la organizacion. Se refresco sobre el estado de los proyectos en base a feedbacks de los docentes , lineamientos. 
 Durante esta reunión, se discutió la transición del proyecto completo. Se abordaron la necesidad de rediseñar componentes y funcionalidades, y la organización del equipo para el sprint 0.
-Reencuentro con equipo y bienvenida y onboarding a nuevo integrante Erick. Acceso a la organizacion. Se refresco sobre el estado de los proyectos en base a feedbacks de los docentes , lineamientos. Durante esta reunión, se discutió la transición del proyecto completo. Se abordaron la necesidad de rediseñar componentes y funcionalidades, y la organización del equipo para el sprint 0.
 
 Aspectos Generales:
 
