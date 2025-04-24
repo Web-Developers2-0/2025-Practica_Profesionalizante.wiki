@@ -30,6 +30,7 @@ Asistencia: Emilce Robles, Ana Paula Velez, Noah Nicanor Peralta Cassutti, Marco
 En esta reunión, se revisaron las condiciones técnicas para el correcto desarrollo de las aplicaciones web y mobile También se discutió la necesidad de despejar dudas acerca del diseño para, a partir de ello, especificar los requerimientos del sistema (IEE 830 e Historias de Usuario).
 
 Asistencia: Emilce Robles, Ana Paula Velez, Noah Nicanor Peralta Cassutti, Marco Virinni, Valentin Lorenti, Erick Lopez
+
 ---
 
 ### 3) **Reunión - Daily (17/04/2025)**
@@ -45,6 +46,7 @@ Asistencia: Emilce Robles, Noah Nicanor Peralta Cassutti, Marco Virinni, Valenti
 En esta reunion revisamos cosas finales de este sprint, ordenamos las historias de usuario y vimos que requerimientos (funcionalidades) podríamos aportar nuevas a los proyectos.
 
 Asistencia: Emilce Robles, Noah Nicanor Peralta Cassutti, Marco Virinni, Valentin Lorenti, Erick Lopez
+
 ---
 
 # 🔄 Sprint Retrospective - Sprint [Nº 0]
