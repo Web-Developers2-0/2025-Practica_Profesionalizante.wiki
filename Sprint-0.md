@@ -89,3 +89,13 @@ Asistencia: Emilce Robles, Ana Paula Velez, Noah Nicanor Peralta Cassutti, Marco
 ### 4) **Reunión - Daily (19/04/2025)**
 
 En esta reunion revisamos cosas finales de este sprint, ordenamos las historias de usuario y vimos que requerimientos (funcionalidades) podríamos aportar nuevas a los proyectos.
+
+---
+
+### 5) **Reunión - Retrospective (23/04/2025)**
+
+Link al Tablero Retrospective: https://miro.com/app/board/uXjVI-3kQ1Q=/
+
+Asistencia: Emilce Robles, Ana Paula Velez, Marco Virinni, Valentin Lorenti, Erick Lopez
+![image](https://github.com/user-attachments/assets/71b22d2a-a04a-4cb1-90b5-e5f559209d0e)
+
