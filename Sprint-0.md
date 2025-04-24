@@ -1,19 +1,17 @@
 Registro de Ceremonias
 
-# 📝 Sprint Planning - Sprint [Nº 0]
-
 **🗓 Fecha:** [21/04/2025]  
-**🎯 Sprint Goal:** []  
+**🎯 Sprint Goal:** [Completar las US y Tasks propuestas para el sprint]  
 
 ## 💬 Comentarios o decisiones clave
 
 - [ ] Se decidió priorizar funcionalidades core antes que mejoras UI.
 - [ ] Se solicitó revisión del endpoint de autenticación.
 
-
+---
 # 🗓 DAILYS - Sprint [Nº 0]
 
-### 1) **Reunión - Planning (10/04/2025)**
+# 📝 1) Sprint Planning - Sprint [Nº 0] (10/04/2025)**
 
 Durante esta reunión, se discutió la transición del proyecto completo. Se abordaron la necesidad de rediseñar componentes y funcionalidades, y la organización del equipo para el sprint 0.
 
@@ -26,10 +24,7 @@ Durante esta reunión, se discutió la transición del proyecto completo. Se abo
 
 Asistencia: Emilce Robles, Ana Paula Velez, Noah Nicanor Peralta Cassutti, Marco Virinni, Valentin Lorenti, Erick Lopez
 
-
 ---
-
-
 ### 2) **Reunión - Daily (11/04/2025)**
 
 En esta reunión, se revisaron las condiciones técnicas para el correcto desarrollo de las aplicaciones web y mobile También se discutió la necesidad de despejar dudas acerca del diseño para, a partir de ello, especificar los requerimientos del sistema (IEE 830 e Historias de Usuario).
