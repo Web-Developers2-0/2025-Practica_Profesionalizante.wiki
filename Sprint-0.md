@@ -5,8 +5,8 @@
 
 ## 💬 Comentarios o decisiones clave
 
-- [ ] Se decidió priorizar funcionalidades core antes que mejoras UI.
-- [ ] Se solicitó revisión del endpoint de autenticación.
+- [ ] Decidimos priorizar tanto mejoras en las funcionalidades, como así también refinar la UI .
+- [ ] Como equipo priorizamos revisar los endpoints de autenticación y pasarela de pagos ya que son requeridos por el modelo de negocio.
 
 ---
 # 🗓 DAILYS - Sprint [Nº 0]
@@ -23,32 +23,32 @@ Crear un nuevo repositorio en la organización.
 Revisar y adaptar el documento IEE 830
 Compartir en Whatsapp los enlaces importantes y el Excel del cronograma.
 Participar en la definición de los requerimientos de los cambios
-Asistencia: Emilce Robles, Ana Paula Velez, Noah Nicanor Peralta Cassutti, Marco Virinni, Valentin Lorenti, Erick Lopez
+Asistencia: Emilce Robles, Ana Paula Velez, Noah Nicanor Peralta Cassutti, Marco Virinni, Valentino Lorenti, Erick Lopez
 
 2) Reunión - Daily (16/04/2025)
 Creacion del Repo , proyecto kanban y wiki. Lectura grupal de requerimientos solicitados. Se establecieron horarios fijos a las ceremonias. En esta reunión, se revisaron las condiciones técnicas para el correcto desarrollo de las aplicaciones web y mobile También se discutió la necesidad de despejar dudas acerca del diseño para, a partir de ello, especificar los requerimientos del sistema (IEE 830 e Historias de Usuario).
 
-Asistencia: Emilce Robles, Ana Paula Velez, Noah Nicanor Peralta Cassutti, Marco Virinni, Valentin Lorenti, Erick Lopez
+Asistencia: Emilce Robles, Ana Paula Velez, Noah Nicanor Peralta Cassutti, Marco Virinni, Valentino Lorenti, Erick Lopez
 
 3) Reunión - Daily (21/04/2025)
 Bienvenida Valentino, onboarding. Acceso a la organizacion. Levantamos todos los integrantes todos los proyectos con finalidad de puesta en marcha y reporte de bugs. Se arman US solicitadas para el Sprint 0. Se define esquema de wiki y se definen roles del equipo.
 
 Revisamos las historias de usuario y tratamos de que todos deployemos los 2 proyectos, ya que había compañeros que no habían estado en los mismos.
 
-Asistencia: Emilce Robles, Ana Paula Velez, Noah Nicanor Peralta Cassutti, Marco Virinni, Valentin Lorenti, Erick Lopez
+Asistencia: Emilce Robles, Ana Paula Velez, Noah Nicanor Peralta Cassutti, Marco Virinni, Valentino Lorenti, Erick Lopez
 
-4) Reunión - Daily (19/04/2025)
+4) Reunión - Daily (22/04/2025)
 Se define arquitectura de carpetas en el repositorio subiendo asi los proyectos y documentaciones al repositorio. Se crean y establece sistema de branches fundamentales por el momento. Se crea el produckt backlog a trabajar.
 
 En esta reunion revisamos cosas finales de este sprint, ordenamos las historias de usuario y vimos que requerimientos (funcionalidades) podríamos aportar nuevas a los proyectos.
 
-Asistencia: Emilce Robles, Ana Paula Velez, Noah Nicanor Peralta Cassutti, Marco Virinni, Valentin Lorenti, Erick Lopez
+Asistencia: Emilce Robles, Ana Paula Velez, Noah Nicanor Peralta Cassutti, Marco Virinni, Valentino Lorenti, Erick Lopez
 ---
 
 # 🔄 Sprint Retrospective - Sprint [Nº 0]
 
 **🗓 Fecha:** [23/04/2025]  
-**👥 Participantes:** [Emilce Robles, Ana Paula Velez, Marco Virinni, Valentin Lorenti, Erick Lopez]
+**👥 Participantes:** [Emilce Robles, Ana Paula Velez, Marco Virinni, Valentino Lorenti, Erick Lopez, Noah Nicanor Cassutti]
 
 ## ❌ ¿Qué salió mal?
 
