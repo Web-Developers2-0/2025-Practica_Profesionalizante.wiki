@@ -11,30 +11,7 @@ Registro de Ceremonias
 - [ ] Se solicitó revisión del endpoint de autenticación.
 
 
-# ✅ Sprint Review - Sprint [Nº 0]
-
-**🗓 Fecha:** [dd/mm/aaaa]  
-**👥 Participantes:** []
-
-## 🧩 Historias completadas
-
-| ID | Título | Estado | Observaciones |
-|----|--------|--------|----------------|
-| US01 | Titulo de la funcionalidad | ✅🟡 Estado| algun extra |
-
-## 📌 Pendientes o mejoras para próximos sprints
-
-- Agregar mensajes de error en formularios.
-- Testear el flujo completo de registro.
-
-
-
-
 # 🗓 DAILYS - Sprint [Nº 0]
-
-| 👥 Integrantes presentes: | Minuta | Fecha |
-|--------|-------------|----------|
-| Nombre Apellido,Nombre Apellido, Nombre Apellido  | Resumen |  25/05 |
 
 ### 1) **Reunión - Planning (10/04/2025)**
 
@@ -101,6 +78,7 @@ En esta reunion revisamos cosas finales de este sprint, ordenamos las historias 
 * Respetar las dailys, poner compromiso
 * Pedir ayuda antes de que sea muy tarde
 
+Link al tablero: https://miro.com/app/board/uXjVI-3kQ1Q=/
 
 ![image](https://github.com/user-attachments/assets/71b22d2a-a04a-4cb1-90b5-e5f559209d0e)
 
