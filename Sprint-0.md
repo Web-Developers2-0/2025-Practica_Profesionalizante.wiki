@@ -28,26 +28,6 @@ Registro de Ceremonias
 - Testear el flujo completo de registro.
 
 
-# 🔄 Sprint Retrospective - Sprint [Nº 0]
-
-**🗓 Fecha:** [dd/mm/aaaa]  
-**👥 Participantes:** []
-
-## 👍 ¿Qué salió bien?
-
-- El equipo colaboró fluidamente en los PR.
-- Se completaron todas las tareas comprometidas.
-- Buena comunicación entre backend y frontend.
-
-## 💪 ¿Qué podría mejorar?
-
-- Falta documentación de endpoints nuevos.
-
-## 🛠 Acciones de mejora (para el próximo sprint)
-
-| Acción | Responsable | Deadline |
-|--------|-------------|----------|
-|  | | 25/05 |
 
 
 # 🗓 DAILYS - Sprint [Nº 0]
@@ -92,10 +72,35 @@ En esta reunion revisamos cosas finales de este sprint, ordenamos las historias 
 
 ---
 
-### 5) **Reunión - Retrospective (23/04/2025)**
+# 🔄 Sprint Retrospective - Sprint [Nº 0]
 
-Link al Tablero Retrospective: https://miro.com/app/board/uXjVI-3kQ1Q=/
+**🗓 Fecha:** [23/04/2025]  
+**👥 Participantes:** [Emilce Robles, Ana Paula Velez, Marco Virinni, Valentin Lorenti, Erick Lopez]
 
-Asistencia: Emilce Robles, Ana Paula Velez, Marco Virinni, Valentin Lorenti, Erick Lopez
+## ❌ ¿Qué salió mal?
+
+* Demora en tomar tareas
+* Falta de claridad en la definición de roles
+* Dificultades para coordinar los horarios de las reuniones
+* Reporte del equipo: si no asiste o llega tarde, debe avisar
+
+## 👍 ¿Qué salió bien?
+
+* Se pudo entregar la mayor parte de las consignas
+* Marco se puso la 10 como SM
+* Se respetaron los horarios/días/estructura de las dailys
+* Onboarding de nuevos integrantes
+
+## 💪 ¿Qué podría mejorar?
+
+* Mejorar comunicación y coordinación en el equipo
+* Asignar más tareas al equipo
+* Siempre pasar reporte de cómo van con la tarea asignada
+* Usar herramientas de gestión
+* Más proactividad
+* Respetar las dailys, poner compromiso
+* Pedir ayuda antes de que sea muy tarde
+
+
 ![image](https://github.com/user-attachments/assets/71b22d2a-a04a-4cb1-90b5-e5f559209d0e)
 
