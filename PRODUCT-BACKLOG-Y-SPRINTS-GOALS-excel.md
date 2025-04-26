@@ -1,0 +1,1 @@
+Product backlog y sprints goals internos : https://docs.google.com/spreadsheets/d/1imR5prYafUlnYxNE5WLJNaHa-W6Jg86A/edit?gid=1454883143#gid=1454883143
