@@ -243,7 +243,7 @@ Asistencia: Emilce Robles, Ana Paula Velez, Noah Nicanor Peralta Cassutti, Marco
 - Progreso en pruebas del carrito rediseñado.
 
 ---
-### 🧩 Daily – 03/06/2025
+### 🧩 Daily – 02/06/2025
 - Consolidación de las tareas completadas.
 - Revisión final de entregables y conexión con Mercado Pago.
 - Validación de las pruebas registradas en la planilla de Test Cases.
