@@ -192,3 +192,60 @@ Link al tablero: https://miro.com/app/board/uXjVI-3kQ1Q=/
 - Automatizar pruebas clave.
 
  
+---
+
+# 🚀 Sprint 2
+**🗓 Fecha:** 16/05/2025 – 04/06/2025
+**🎯 Sprint Goal:** Implementar funcionalidades clave orientadas a la experiencia del usuario en web y mobile, incluyendo mejoras visuales, integración de medios de contacto y tests funcionales. Se avanzó además en aspectos de accesibilidad, seguridad y pruebas automatizadas.
+
+💬 Comentarios o decisiones clave
+- [x] Se incorporaron animaciones y mejoras en la interfaz para optimizar la navegación.
+- [x] Se integró el formulario de contacto y el botón de WhatsApp en la web.
+- [x] Se implementaron notificaciones en la app mobile, junto con mensaje de bienvenida y actualización de foto de perfil.
+- [x] Se realizaron pruebas funcionales y automáticas para validar login y registro.
+- [x] Se avanzó con el rediseño visual del carrito y la pasarela de pagos.
+- [x] Se realizó el deploy de la app para pruebas públicas.
+
+📝 Sprint Planning - Sprint 2 (16/05/2025)
+- Se distribuyeron las nuevas US entre los miembros, asegurando balance de carga.
+- Se discutió la necesidad de avanzar con tareas de automatización para login y registro.
+- Se definió realizar ajustes en el flujo de notificaciones tras pruebas de integración fallidas.
+- Se asignaron responsables para la conexión de servicios externos como EmailJS y Cloudinary.
+
+Asistencia: Emilce Robles, Ana Paula Velez, Noah Nicanor Peralta Cassutti, Marco Virinni, Valentino Lorenti, Erick Lopez.
+
+---
+
+## 🗓 DAILYS - Sprint 2
+
+---
+### 🧩 Daily – 20/05/2025
+- Implementación del módulo de animaciones en web.
+- Progreso en integración del formulario de contacto.
+- Pruebas de diseño para el botón de WhatsApp.
+
+---
+### 🧩 Daily – 22/05/2025
+- Ajustes en la UI de la app móvil: mensaje de bienvenida y secciones de perfil.
+- Conexión inicial con Cloudinary para subir imágenes.
+- Resolución de errores en eventos mobile.
+
+---
+### 🧩 Daily – 27/05/2025
+- Inicio de pruebas de envío de notificaciones en backend.
+- Validación del botón de arrepentimiento y flujo de cancelación.
+- Revisión del dashboard de administración.
+
+---
+### 🧩 Daily – 29/05/2025
+- Testeo del deploy mobile y ajustes visuales.
+- Automatización del test de login con Selenium.
+- Progreso en pruebas del carrito rediseñado.
+
+---
+### 🧩 Daily – 03/06/2025
+- Consolidación de las tareas completadas.
+- Revisión final de entregables y conexión con Mercado Pago.
+- Validación de las pruebas registradas en la planilla de Test Cases.
+
+Asistencia en todas las dailys: Emilce Robles, Ana Paula Velez, Noah Nicanor Peralta Cassutti, Marco Virinni, Valentino Lorenti, Erick Lopez.
