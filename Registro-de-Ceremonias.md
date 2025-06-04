@@ -256,6 +256,7 @@ Asistencia en todas las dailys: Emilce Robles, Ana Paula Velez, Noah Nicanor Per
 **👥 Participantes:** Emilce Robles, Ana Paula Velez, Noah Nicanor Peralta Cassutti, Marco Virinni, Valentino Lorenti, Erick Lopez.
 
 ### ❌ ¿Qué salió mal?
+- Demoras por el issue de seguridad con las cuentas de github, el soporte oficial tardó más de 10 dias en resolverlo parcialmente. Hubieron issues que no se recuperaron (quedaron ocultas)
 - Falta de comunicación fluida entre miembros del equipo, lo que generó confusiones y retrabajos.
 - Algunas tareas quedaron retrasadas por entregas fuera de plazo o falta de seguimiento en tiempo real.
 - Se detectó poca documentación de bugs o mejoras sugeridas en etapas intermedias del sprint.
