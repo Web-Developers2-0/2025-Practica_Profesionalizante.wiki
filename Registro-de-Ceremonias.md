@@ -249,3 +249,25 @@ Asistencia: Emilce Robles, Ana Paula Velez, Noah Nicanor Peralta Cassutti, Marco
 - Validación de las pruebas registradas en la planilla de Test Cases.
 
 Asistencia en todas las dailys: Emilce Robles, Ana Paula Velez, Noah Nicanor Peralta Cassutti, Marco Virinni, Valentino Lorenti, Erick Lopez.
+
+---
+## 🔄 Sprint Retrospective - Sprint 2 (3/06/2025)
+
+**👥 Participantes:** Emilce Robles, Ana Paula Velez, Noah Nicanor Peralta Cassutti, Marco Virinni, Valentino Lorenti, Erick Lopez.
+
+### ❌ ¿Qué salió mal?
+- Falta de comunicación fluida entre miembros del equipo, lo que generó confusiones y retrabajos.
+- Algunas tareas quedaron retrasadas por entregas fuera de plazo o falta de seguimiento en tiempo real.
+- Se detectó poca documentación de bugs o mejoras sugeridas en etapas intermedias del sprint.
+- Hubo necesidad de rehacer o ajustar cambios por falta de sincronización entre ramas y repositorios.
+
+### 👍 ¿Qué salió bien?
+- Se lograron importantes avances funcionales, incluyendo animaciones en el frontend, mejoras en la experiencia de usuario y conexión con servicios externos como EmailJS, Cloudinary y Mercado Pago.
+- Se implementó exitosamente el formulario de contacto, subida de imagen de perfil, pantallas de eventos mobile y componentes reutilizables.
+- Se realizaron tests automatizados con Selenium para los formularios de login y registro.
+- Se completaron los deploys en frontend y backend.
+
+### 💪 ¿Qué podría mejorar?
+- Acordar checkpoints intermedios de seguimiento para detectar desvíos antes del cierre del sprint.
+- Definir responsable de actualización diaria del board y la documentación.
+- Documentar los bugs encontrados, mejoras propuestas y decisiones tomadas.
